@@ -1,0 +1,80 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "(Codeforces) Compile and Run with Input/Output",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/C",
+                "javac Main.java && java Main < input.txt > output.txt"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "detail": "Compiles Main.java and then runs it with input.txt as input, outputting to output.txt."
+        },
+        {
+            "label": "(Codechef) Compile and Run with Input/Output",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/C",
+                "javac Codechef.java && java Codechef < input.txt > output.txt"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "detail": "Compiles Codechef.java and then runs it with input.txt as input, outputting to output.txt."
+        },
+        {
+            "label": "(Codeforces) Compile && check",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/C",
+                "javac Main.java && java Main < input.txt > output.txt && fc output.txt expected.txt"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "detail": "Compile && Check with Expected Output"
+        },
+        {
+            "label": "(Codechef) Compile && check",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/C",
+                "javac Codechef.java && java Codechef < input.txt > output.txt && fc output.txt expected.txt"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "detail": "Compile && Check with Expected Output"
+        },
+        {
+            "label": "(SmartExpense) Calculate the total expense",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/C",
+                "javac SmartExpense.java && java SmartExpense < input.txt > output.txt"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "detail": "Calculate the total expense"
+        },
+    ]
+}
